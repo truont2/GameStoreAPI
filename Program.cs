@@ -1,0 +1,14 @@
+using GameStore.Api.Dtos;
+using GameStore.Api.Endpoints;
+
+var builder = WebApplication.CreateBuilder(args);
+// where we define the different services
+builder.Services.AddValidation(); // register validation service
+
+var app = builder.Build();
+
+// where we define endpoints
+app.MapGamesEndpoints();
+
+
+app.Run();
