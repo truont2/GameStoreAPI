@@ -13,4 +13,5 @@ namespace GameStore.Api.Models
         public int GenreId {get; set;} // explicitely set FK, relationship is not nullable but required
         public decimal Price { get; set; }
         public DateOnly ReleaseDate { get; set; }
+    }
 }

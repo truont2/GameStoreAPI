@@ -16,5 +16,7 @@ var app = builder.Build();
 // where we define endpoints
 app.MapGamesEndpoints();
 
+// run latest migration when the application runs
+app.MigrateDb();
 
 app.Run();
