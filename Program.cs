@@ -2,14 +2,14 @@ using System.Data.Common;
 using GameStore.Api.Data;
 using GameStore.Api.Dtos;
 using GameStore.Api.Endpoints;
+using GameStore.Api.Models;
+using Microsoft.Extensions.Options;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // where we define the different services
 builder.Services.AddValidation(); // register validation service
-// add DbContext using dependency injection to connect to DB
-var connString = "Data Source=GameStore.db";
-builder.Services.AddSqlite<GameStoreContext>(connString); // register connection
+builder.AddGameStoreDb(); // connect to database using extension method
 
 var app = builder.Build();
 

@@ -4,12 +4,12 @@ using System.Linq;
 using System.Threading.Tasks;
 
 namespace GameStore.Api.Dtos
-{   
-     // define all the properties we want to send the client
-    public record GameDto(
+{
+    public record GameDetailsDto
+    (
         int Id, 
         string Name, 
-        string Genre, 
+        int GenreId, 
         decimal Price, 
         DateOnly ReleaseDate
     );
